@@ -1,0 +1,46 @@
+.vs/
+
+# Скомпилированные объектные файлы
+*.o
+*.obj
+
+# Скомпилированные исполняемые файлы
+*.exe
+*.out
+*.app
+
+# Временные и резервные файлы
+*~
+*.swp
+*.bak
+*.tmp
+
+# Файлы сборки
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+
+# Каталоги IDE и среды разработки
+.vscode/
+.idea/
+*.code-workspace
+
+# Кэш сборки и конфигурации
+build/
+bin/
+debug/
+release/
+
+# Логи
+*.log
+
+# Пользовательские настройки IDE
+*.user
+*.suo
+*.vcxproj.user
+
+
+# Windows
+Thumbs.db
+desktop.ini
